@@ -5,9 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>A3 Services | Strategy & Innovation</title>
-    <meta name="description" content="A3 Services delivers Mendix, RPA, UiPath and AI integrated enterprise solutions with services, training and resourcing.">
+    <meta name="description" content="A3 Services delivers Mendix, RPA, UiPath and AI integrated enterprise solutions.">
 
-    <link rel="icon" href="./assets/favicon.ico">
     <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
@@ -16,24 +15,33 @@
 <header class="header">
     <div class="container header-flex">
         <div class="brand">
-            <img src="./assets/logo.jpeg" alt="A3 Services Logo">
+            <img src="./assets/logo.png" alt="A3 Logo">
             <span>A3 Services</span>
         </div>
 
         <nav class="nav">
             <a href="#services">Technologies</a>
             <a href="#offerings">What We Offer</a>
-            <button class="btn-primary btn-header" id="openModal">Reach Out to Us</button>
+            <button class="btn-primary btn-header" id="openModal">
+                Reach Out to Us
+            </button>
         </nav>
     </div>
 </header>
 
 <!-- HERO -->
 <section class="hero">
-    <div class="container hero-container">
-        <div class="hero-logo-wrap">
-            <img src="./assets/logo.jpeg" alt="A3 Services Logo" class="hero-logo">
-        </div>
+<div class="hero-logo-wrap">
+    <img
+        src="./assets/logo.png"
+        alt="A3 Logo"
+        class="hero-logo"
+    >
+    <div class="hero-logo-text">
+        Aira Advanced Associations
+    </div>
+</div>
+
 
         <h1>Strategy & Innovation</h1>
 
@@ -51,89 +59,16 @@
         <button class="btn-primary btn-hero" id="openModalHero">
             Reach Out to Us
         </button>
+
     </div>
 </section>
 
-<!-- TECHNOLOGIES -->
-<section id="services" class="services">
-    <div class="container">
-        <h2 class="section-title">Our Core Technologies</h2>
-
-        <div class="service-grid">
-            <div class="service-card">
-                <h3>Mendix</h3>
-                <p>Low-code application development for scalable enterprise platforms.</p>
-            </div>
-
-            <div class="service-card">
-                <h3>RPA</h3>
-                <p>Automation of repetitive processes to improve efficiency.</p>
-            </div>
-
-            <div class="service-card">
-                <h3>UiPath</h3>
-                <p>Enterprise-grade RPA implementations.</p>
-            </div>
-
-            <div class="service-card">
-                <h3>AI-Integrated Solutions</h3>
-                <p>Intelligent automation using AI capabilities.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- OFFERINGS -->
-<section id="offerings" class="offerings">
-    <div class="container">
-        <h2 class="section-title">What We Offer</h2>
-
-        <div class="offering-grid">
-            <div class="offering-card">
-                <h3>Services</h3>
-                <p>Consulting, implementation and long-term support.</p>
-            </div>
-
-            <div class="offering-card">
-                <h3>Training</h3>
-                <p>Structured programs for professionals and teams.</p>
-            </div>
-
-            <div class="offering-card">
-                <h3>Resourcing</h3>
-                <p>Skilled Mendix, RPA and AI consultants.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
+<!-- FOOTER -->
 <footer class="footer">
     <div class="container">
         <p>© 2026 A3 Services. Strategy & Innovation.</p>
     </div>
 </footer>
-
-<!-- MODAL -->
-<div class="modal" id="reachModal">
-    <div class="modal-content">
-        <span class="close-btn" id="closeModal">&times;</span>
-
-        <h2>Reach Out to Us</h2>
-
-        <form name="reachout" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-            <input type="hidden" name="form-name" value="reachout">
-            <input type="hidden" name="bot-field">
-
-            <input type="text" name="name" placeholder="Your Name" required>
-            <input type="text" name="country" placeholder="Country" required>
-            <input type="email" name="email" placeholder="Email Address" required>
-            <input type="tel" name="contact" placeholder="Contact Number" required>
-            <textarea name="requirement" placeholder="Reason / Requirement" required></textarea>
-
-            <button type="submit" class="btn-primary">Submit</button>
-        </form>
-    </div>
-</div>
 
 <script src="./js/main.js"></script>
 </body>

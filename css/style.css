@@ -31,14 +31,13 @@ body {
 .header {
     background: linear-gradient(180deg, #0b1220, #0f172a);
     border-bottom: 1px solid var(--border);
-    padding: 0.8rem 0;
+    padding: 0.6rem 0;
 }
 
 .header-flex {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 12px;
 }
 
 .brand {
@@ -48,11 +47,11 @@ body {
 }
 
 .brand img {
-    height: 34px;
+    height: 30px;
 }
 
 .brand span {
-    font-size: 1.2rem;
+    font-size: 1.05rem;
     font-weight: 600;
 }
 
@@ -60,7 +59,7 @@ body {
 .nav {
     display: flex;
     align-items: center;
-    gap: 14px;
+    gap: 16px;
 }
 
 .nav a {
@@ -70,8 +69,8 @@ body {
 }
 
 .btn-header {
-    padding: 8px 16px;
-    font-size: 0.9rem;
+    padding: 8px 14px;
+    font-size: 0.85rem;
 }
 
 /* BUTTON */
@@ -81,7 +80,6 @@ body {
     border: none;
     border-radius: 8px;
     cursor: pointer;
-    transition: all 0.2s ease;
 }
 
 .btn-primary:hover {
@@ -90,103 +88,82 @@ body {
 
 /* ================= HERO ================= */
 .hero {
-    padding: 4.5rem 0;
+    padding: 3.8rem 0 4.5rem; /* ⬅ reduced top padding */
     text-align: center;
-    background: radial-gradient(circle at top, #162447, #0b1220);
+    background: radial-gradient(
+        ellipse at center,
+        #1a2b5f 0%,
+        #0b1220 65%
+    );
 }
 
 .hero-container {
-    max-width: 760px;
+    max-width: 820px;
 }
 
+/* LOGO */
 .hero-logo-wrap {
     display: inline-flex;
-    padding: 12px;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
     border-radius: 50%;
-    background: rgba(255,255,255,0.05);
-    margin-bottom: 22px;
+    background: radial-gradient(
+        circle,
+        rgba(255,255,255,0.08),
+        rgba(255,255,255,0.02)
+    );
+    box-shadow: 0 0 70px rgba(107,78,255,0.15);
+    margin-bottom: 22px; /* ⬅ tighter spacing */
 }
 
 .hero-logo {
-    height: 70px;
+    height: 125px;
+}
+.hero-logo-text {
+    margin-top: 10px;
+    font-size: 0.85rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--secondary);
+    opacity: 0.9;
 }
 
+
+/* HERO TEXT */
 .hero h1 {
-    font-size: 2.1rem;
+    font-size: 2.6rem;
     color: var(--primary);
-    margin-bottom: 12px;
+    margin-bottom: 14px;
 }
 
 .hero-subtext {
-    font-size: 0.95rem;
+    font-size: 1rem;
     color: var(--secondary);
     line-height: 1.6;
-    margin-bottom: 22px;
+    margin-bottom: 20px;
 }
 
-/* HERO PILLS */
+/* PILLS */
 .hero-pill-group {
     display: flex;
-    flex-wrap: wrap;
     justify-content: center;
-    gap: 10px;
-    margin-bottom: 26px;
+    gap: 12px;
+    margin-bottom: 24px;
 }
 
 .hero-pill-group span {
-    padding: 6px 14px;
-    border-radius: 20px;
+    padding: 7px 18px;
+    border-radius: 22px;
     background: rgba(107,78,255,0.18);
     color: var(--primary);
     font-size: 0.85rem;
 }
 
-/* HERO CTA */
+/* CTA */
 .btn-hero {
-    padding: 12px 26px;
-    font-size: 1rem;
-}
-
-/* ================= SECTIONS ================= */
-.services,
-.offerings {
-    padding: 3.8rem 0;
-}
-
-.section-title {
-    text-align: center;
-    color: var(--primary);
-    margin-bottom: 2.2rem;
-    font-size: 1.7rem;
-}
-
-/* CARDS */
-.service-grid,
-.offering-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 18px;
-}
-
-.service-card,
-.offering-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    padding: 20px;
-    border-radius: 10px;
-}
-
-.service-card h3,
-.offering-card h3 {
-    color: var(--primary);
-    margin-bottom: 8px;
+    padding: 14px 30px;
     font-size: 1.05rem;
-}
-
-.service-card p,
-.offering-card p {
-    color: var(--secondary);
-    font-size: 0.9rem;
 }
 
 /* ================= FOOTER ================= */
@@ -195,103 +172,34 @@ body {
     text-align: center;
     padding: 1.4rem 0;
     color: var(--secondary);
-    font-size: 0.85rem;
+    font-size: 0.9rem;
 }
 
-/* ================= MODAL ================= */
-.modal {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,0.7);
-    justify-content: center;
-    align-items: center;
-    z-index: 999;
-}
-
-.modal-content {
-    background: var(--card);
-    padding: 28px;
-    border-radius: 12px;
-    width: 92%;
-    max-width: 420px;
-    position: relative;
-}
-
-.modal-content h2 {
-    color: var(--primary);
-    margin-bottom: 16px;
-}
-
-.modal-content input,
-.modal-content textarea {
-    width: 100%;
-    padding: 11px;
-    margin-bottom: 10px;
-    background: var(--card);
-    border: 1px solid var(--border);
-    color: var(--light);
-    border-radius: 8px;
-}
-
-.close-btn {
-    position: absolute;
-    right: 16px;
-    top: 10px;
-    font-size: 1.5rem;
-    cursor: pointer;
-}
-
-/* ================= DESKTOP ENHANCEMENTS ================= */
-@media (min-width: 768px) {
-    .hero {
-        padding: 6rem 0;
-    }
-
-    .hero-logo {
-        height: 88px;
-    }
-
-    .hero h1 {
-        font-size: 2.8rem;
-    }
-
-    .hero-subtext {
-        font-size: 1.05rem;
-    }
-}
-/* ================= MOBILE HEADER FIX ================= */
+/* ================= MOBILE ================= */
 @media (max-width: 768px) {
 
-    .header {
-        padding: 0.6rem 0;
-    }
-
-    .header-flex {
-        flex-direction: row;
-        justify-content: space-between;
-        align-items: center;
-    }
-
-    /* Hide text navigation on mobile */
     .nav a {
         display: none;
     }
 
-    /* Keep CTA but reduce dominance */
-    .btn-header {
-        padding: 8px 14px;
-        font-size: 0.85rem;
-        border-radius: 6px;
+    .hero {
+        padding: 3.2rem 0 4rem;
     }
 
-    /* Brand cleanup */
-    .brand span {
-        font-size: 1.05rem;
-        line-height: 1.1;
+    .hero-logo {
+        height: 100px;
     }
 
-    .brand img {
-        height: 30px;
+    .hero h1 {
+        font-size: 2rem;
     }
+
+    .hero-subtext {
+        font-size: 0.95rem;
+    }
+    .hero-logo-text {
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+}
+
 }
