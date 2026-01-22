@@ -1,0 +1,8 @@
+Code → Git → Hosting Server → Domain DNS → HTTPS → Public Access
+-------------------------------------------------
+/index.html        (mandatory)
+/css/style.css
+/js/main.js
+/assets/ (images, icons)
+--------------------------------------------
+netlify and godaddy
