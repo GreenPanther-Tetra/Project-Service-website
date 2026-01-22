@@ -260,3 +260,38 @@ body {
         font-size: 1.05rem;
     }
 }
+/* ================= MOBILE HEADER FIX ================= */
+@media (max-width: 768px) {
+
+    .header {
+        padding: 0.6rem 0;
+    }
+
+    .header-flex {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    /* Hide text navigation on mobile */
+    .nav a {
+        display: none;
+    }
+
+    /* Keep CTA but reduce dominance */
+    .btn-header {
+        padding: 8px 14px;
+        font-size: 0.85rem;
+        border-radius: 6px;
+    }
+
+    /* Brand cleanup */
+    .brand span {
+        font-size: 1.05rem;
+        line-height: 1.1;
+    }
+
+    .brand img {
+        height: 30px;
+    }
+}
