@@ -133,7 +133,7 @@ body {
 }
 
 .hero-logo {
-    width: 115px;
+    width: 190px;
     filter: drop-shadow(0 0 34px rgba(155, 145, 255, 0.55));
 }
 
@@ -256,3 +256,9 @@ body {
         font-size: 16px;
     }
 }
+@media (max-width: 768px) {
+    .hero-logo {
+        width: 120px;
+    }
+}
+
