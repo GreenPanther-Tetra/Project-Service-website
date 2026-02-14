@@ -6,3 +6,4 @@ Code → Git → Hosting Server → Domain DNS → HTTPS → Public Access
 /assets/ (images, icons)
 --------------------------------------------
 netlify and godaddy
+-----------------------------------------------------

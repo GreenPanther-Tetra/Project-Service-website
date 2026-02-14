@@ -224,6 +224,15 @@ body {
     line-height: 1.6;
     color: #e7e8ff;
 }
+.card a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
 
 /* ======================
    FOOTER
@@ -260,5 +269,126 @@ body {
     .hero-logo {
         width: 120px;
     }
+}
+/* ======================
+   MENDIX PAGE BACKGROUND
+====================== */
+.mendix-page {
+    position: relative;
+    overflow: hidden;
+}
+
+.mendix-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: 
+        linear-gradient(
+            180deg,
+            rgba(40, 44, 120, 0.85),
+            rgba(25, 30, 90, 0.9)
+        ),
+        url("../assets/mendix-bg.png");
+    background-repeat: no-repeat;
+    background-position: center 20%;
+    background-size: 60%;
+    opacity: 0.5;   /* Controls blend softness */
+    z-index: 0;
+}
+
+.mendix-page .container {
+    position: relative;
+    z-index: 1;
+}
+/* ======================
+   RPA PAGE BACKGROUND
+====================== */
+.rpa-page {
+    position: relative;
+    overflow: hidden;
+}
+
+.rpa-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: 
+        linear-gradient(
+            180deg,
+            rgba(40, 44, 120, 0.85),
+            rgba(25, 30, 90, 0.9)
+        ),
+        url("../assets/rpa-bg.jpg");
+    background-repeat: no-repeat;
+    background-position: center 20%;
+    background-size: 95%;
+    opacity: 0.5;   /* Controls blend softness */
+    z-index: 0;
+}
+
+.rpa-page .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* ======================
+   UI PATH PAGE BACKGROUND
+====================== */
+.uipath-page {
+    position: relative;
+    overflow: hidden;
+}
+
+.uipath-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: 
+        linear-gradient(
+            180deg,
+            rgba(40, 44, 120, 0.85),
+            rgba(25, 30, 90, 0.9)
+        ),
+        url("../assets/uipath-bg.jpg");
+    background-repeat: no-repeat;
+    background-position: center 20%;
+    background-size: 95%;
+    opacity: 0.5;   /* Controls blend softness */
+    z-index: 0;
+}
+
+.uipath-page .container {
+    position: relative;
+    z-index: 1;
+}
+/* ======================
+  Automations PAGE BACKGROUND
+====================== */
+.automations-page {
+    position: relative;
+    overflow: hidden;
+}
+
+.automations-page::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: 
+        linear-gradient(
+            180deg,
+            rgba(40, 44, 120, 0.85),
+            rgba(25, 30, 90, 0.9)
+        ),
+        url("../assets/automations-bg.jpg");
+    background-repeat: no-repeat;
+    background-position: center 20%;
+    background-size: 95%;
+    opacity: 0.5;   /* Controls blend softness */
+    z-index: 0;
+}
+
+.automations-page .container {
+    position: relative;
+    z-index: 1;
 }
 
