@@ -112,6 +112,35 @@
         </div>
     </div>
 </section>
+<!-- REACH OUT MODAL -->
+<div class="modal" id="reachModal">
+    <div class="modal-content">
+
+        <span class="close-btn" id="closeModal">&times;</span>
+
+        <h2>Reach Out to Us</h2>
+
+        <form name="contact" method="POST" data-netlify="true">
+            
+            <!-- Required for Netlify -->
+            <input type="hidden" name="form-name" value="contact">
+
+            <input type="text" name="fullname" placeholder="Full Name" required>
+
+            <input type="email" name="email" placeholder="Email ID" required>
+
+            <input type="tel" name="mobile" placeholder="Mobile Number" required>
+
+            <textarea name="description" placeholder="Describe your requirement..." rows="5" required></textarea>
+
+            <button type="submit" class="btn-primary">
+                Send Request
+            </button>
+
+        </form>
+    </div>
+</div>
+
 
 <!-- FOOTER -->
 <footer class="footer">
