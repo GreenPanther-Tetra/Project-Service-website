@@ -9,48 +9,13 @@
 }
 
 body {
-    position: relative;
+    background: #ffffff;
+    color: #1e1e1e;
     min-height: 100vh;
-    color: #ffffff;
-    overflow-x: hidden;
 }
-
-/* Background Image Layer */
-body::before {
-    content: "";
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-
-    background: url("../assets/home-bg.jpg") center/cover no-repeat;
-
-    opacity: 0.5;   /* 50% opacity */
-    z-index: -2;
-}
-
-/* Optional dark overlay for readability */
-body::after {
-    content: "";
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-
-    background: linear-gradient(
-        180deg,
-        rgba(25, 30, 90, 0.8),
-        rgba(15, 18, 60, 0.85)
-    );
-
-    z-index: -1;
-}
-
 
 /* ======================
-   LAYOUT HELPERS
+   CONTAINER
 ====================== */
 .container {
     max-width: 1200px;
@@ -59,22 +24,22 @@ body::after {
 }
 
 /* ======================
-   HEADER
+   HEADER (White + Purple)
 ====================== */
 .header {
     position: sticky;
     top: 0;
     z-index: 100;
-    background: rgba(40, 44, 120, 0.55);
-    backdrop-filter: blur(14px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background: #ffffff;
+    border-bottom: 1px solid #eee;
+    transition: 0.3s ease;
 }
 
 .header-flex {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    height: 72px;
+    height: 75px;
 }
 
 .brand {
@@ -84,53 +49,66 @@ body::after {
 }
 
 .brand img {
-    width: 30px;
-    height: 30px;
+    width: 34px;
 }
 
 .brand span {
-    font-size: 20px;
+    font-size: 22px;
     font-weight: 600;
+    color: #6f2dbd;
 }
 
+/* NAV */
 .nav a {
-    margin-right: 26px;
+    margin-right: 28px;
     text-decoration: none;
-    color: #e6e8ff;
+    color: #333;
     font-size: 15px;
+    position: relative;
+    transition: 0.3s ease;
+}
+
+.nav a::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: #6f2dbd;
+    transition: 0.3s ease;
 }
 
 .nav a:hover {
-    color: #c6c9ff;
+    color: #6f2dbd;
+}
+
+.nav a:hover::after {
+    width: 100%;
 }
 
 /* ======================
    BUTTONS
 ====================== */
 .btn-primary {
-    background: linear-gradient(135deg, #7b68ff, #9c8cff);
+    background: linear-gradient(135deg, #6f2dbd, #9d4edd);
     border: none;
     color: #ffffff;
-    padding: 12px 22px;
+    padding: 12px 24px;
     border-radius: 10px;
     font-size: 15px;
     cursor: pointer;
-    box-shadow: 0 10px 26px rgba(123, 104, 255, 0.35);
-    transition: all 0.2s ease;
+    transition: 0.3s ease;
 }
 
 .btn-primary:hover {
-    transform: translateY(-1px);
-    box-shadow: 0 14px 30px rgba(123, 104, 255, 0.45);
-}
-
-.btn-header {
-    padding: 10px 20px;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(111, 45, 189, 0.35);
 }
 
 .btn-hero {
     margin-top: 32px;
-    padding: 16px 44px;
+    padding: 16px 48px;
     font-size: 18px;
 }
 
@@ -138,85 +116,79 @@ body::after {
    HERO
 ====================== */
 .hero {
-    min-height: calc(100vh - 72px);
+    min-height: calc(100vh - 75px);
     display: flex;
     align-items: center;
+    justify-content: center;
+    background: #f5f2fb;
 }
 
 .hero-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
     text-align: center;
-    padding-top: 20px;
-}
-
-.hero-logo-wrap {
-    margin-bottom: 20px;
+    animation: fadeUp 1s ease forwards;
 }
 
 .hero-logo {
-    width: 190px;
-    filter: drop-shadow(0 0 34px rgba(155, 145, 255, 0.55));
+    width: 180px;
+    margin-bottom: 20px;
 }
 
 .hero-logo-text {
-    margin-top: 10px;
     font-size: 14px;
-    letter-spacing: 2px;
+    letter-spacing: 3px;
     text-transform: uppercase;
-    color: #e0e2ff;
-    opacity: 0.9;
+    color: #6f2dbd;
+    margin-bottom: 20px;
 }
 
 .hero h1 {
-    font-size: 52px;
+    font-size: 58px;
     font-weight: 700;
-    margin: 22px 0 14px;
-    color: #b6b0ff;
+    color: #6f2dbd;
+    margin-bottom: 20px;
 }
 
 .hero-subtext {
     max-width: 720px;
-    font-size: 18px;
+    margin: 0 auto;
+    font-size: 20px;
     line-height: 1.6;
-    color: #e4e6ff;
+    color: #555;
 }
 
-/* ======================
-   PILLS
-====================== */
+/* Hero Pills */
 .hero-pill-group {
     display: flex;
-    gap: 16px;
-    margin-top: 26px;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 30px;
 }
 
 .hero-pill-group span {
-    padding: 10px 22px;
+    padding: 10px 24px;
     border-radius: 999px;
-    background: rgba(140, 130, 255, 0.3);
-    color: #f1f2ff;
-    font-size: 14px;
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: #ffffff;
+    border: 1px solid #e4d7f5;
+    color: #6f2dbd;
+    font-weight: 500;
 }
 
 /* ======================
    SECTIONS
 ====================== */
 .section {
-    padding: 80px 0;
+    padding: 90px 0;
 }
 
 .section-alt {
-    background: rgba(255, 255, 255, 0.03);
+    background: #f9f6fd;
 }
 
 .section-title {
     text-align: center;
-    font-size: 36px;
+    font-size: 38px;
     margin-bottom: 50px;
-    color: #c4c0ff;
+    color: #6f2dbd;
 }
 
 /* ======================
@@ -224,52 +196,94 @@ body::after {
 ====================== */
 .card-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 26px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
 }
 
 .card {
-    background: rgba(255, 255, 255, 0.08);
+    background: #ffffff;
     border-radius: 16px;
-    padding: 28px;
-    backdrop-filter: blur(8px);
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 30px;
+    border: 1px solid #eee;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 30px rgba(111, 45, 189, 0.15);
 }
 
 .card h3 {
     font-size: 20px;
-    margin-bottom: 10px;
-    color: #ffffff;
+    margin-bottom: 12px;
+    color: #6f2dbd;
 }
 
 .card p {
     font-size: 15px;
     line-height: 1.6;
-    color: #e7e8ff;
+    color: #555;
 }
-.card a {
-    color: #ffffff;
-    text-decoration: none;
-}
-
-.card a:hover {
-    text-decoration: underline;
-}
-
 
 /* ======================
    FOOTER
 ====================== */
 .footer {
-    padding: 24px 0;
+    padding: 30px 0;
     text-align: center;
-    background: rgba(25, 30, 90, 0.6);
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    background: #6f2dbd;
+    color: #ffffff;
 }
 
-.footer p {
+/* ======================
+   MODAL
+====================== */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal-content {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    width: 90%;
+    max-width: 500px;
+}
+
+.modal-content h2 {
+    color: #6f2dbd;
+    margin-bottom: 20px;
+}
+
+.modal-content input,
+.modal-content textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
     font-size: 14px;
-    color: #cfd2ff;
+}
+
+/* ======================
+   ANIMATIONS
+====================== */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 /* ======================
@@ -287,276 +301,8 @@ body::after {
     .hero-subtext {
         font-size: 16px;
     }
-}
-@media (max-width: 768px) {
+
     .hero-logo {
-        width: 120px;
+        width: 130px;
     }
 }
-/* ======================
-   MENDIX PAGE BACKGROUND
-====================== */
-.mendix-page {
-    position: relative;
-    overflow: hidden;
-}
-
-.mendix-page::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: 
-        linear-gradient(
-            180deg,
-            rgba(40, 44, 120, 0.85),
-            rgba(25, 30, 90, 0.9)
-        ),
-        url("../assets/mendix-bg.png");
-    background-repeat: no-repeat;
-    background-position: center 20%;
-    background-size: 100%;
-    opacity: 0.5;   /* Controls blend softness */
-    z-index: 0;
-}
-
-.mendix-page .container {
-    position: relative;
-    z-index: 1;
-}
-/* ======================
-   RPA PAGE BACKGROUND
-====================== */
-.rpa-page {
-    position: relative;
-    overflow: hidden;
-}
-
-.rpa-page::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: 
-        linear-gradient(
-            180deg,
-            rgba(40, 44, 120, 0.85),
-            rgba(25, 30, 90, 0.9)
-        ),
-        url("../assets/rpa-bg.jpg");
-    background-repeat: no-repeat;
-    background-position: center 20%;
-    background-size: 100%;
-    opacity: 0.5;   /* Controls blend softness */
-    z-index: 0;
-}
-
-.rpa-page .container {
-    position: relative;
-    z-index: 1;
-}
-
-/* ======================
-   UI PATH PAGE BACKGROUND
-====================== */
-.uipath-page {
-    position: relative;
-    overflow: hidden;
-}
-
-.uipath-page::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: 
-        linear-gradient(
-            180deg,
-            rgba(40, 44, 120, 0.85),
-            rgba(25, 30, 90, 0.9)
-        ),
-        url("../assets/uipath-bg.jpg");
-    background-repeat: no-repeat;
-    background-position: center 20%;
-    background-size: 100%;
-    opacity: 0.5;   /* Controls blend softness */
-    z-index: 0;
-}
-
-.uipath-page .container {
-    position: relative;
-    z-index: 1;
-}
-/* ======================
-  Automations PAGE BACKGROUND
-====================== */
-.automations-page {
-    position: relative;
-    overflow: hidden;
-}
-
-.automations-page::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: 
-        linear-gradient(
-            180deg,
-            rgba(40, 44, 120, 0.85),
-            rgba(25, 30, 90, 0.9)
-        ),
-        url("../assets/automations-bg.jpg");
-    background-repeat: no-repeat;
-    background-position: center 20%;
-    background-size: 100%;
-    opacity: 0.5;   /* Controls blend softness */
-    z-index: 0;
-}
-
-.automations-page .container {
-    position: relative;
-    z-index: 1;
-}
-
-/* ======================
-  Resourcing PAGE BACKGROUND
-====================== */
-.resourcing-page {
-    position: relative;
-    overflow: hidden;
-}
-
-.resourcing-page::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: 
-        linear-gradient(
-            180deg,
-            rgba(40, 44, 120, 0.85),
-            rgba(25, 30, 90, 0.9)
-        ),
-        url("../assets/resourcing-bg.jpg");
-    background-repeat: no-repeat;
-    background-position: center 20%;
-    background-size: 100%;
-    opacity: 0.5;   /* Controls blend softness */
-    z-index: 0;
-}
-
-.resourcing-page .container {
-    position: relative;
-    z-index: 1;
-}
-/* ======================
-  Services PAGE BACKGROUND
-====================== */
-.services-page {
-    position: relative;
-    overflow: hidden;
-}
-
-.services-page::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: 
-        linear-gradient(
-            180deg,
-            rgba(40, 44, 120, 0.85),
-            rgba(25, 30, 90, 0.9)
-        ),
-        url("../assets/services-bg.jpg");
-    background-repeat: no-repeat;
-    background-position: center 20%;
-    background-size: 100%;
-    opacity: 0.5;   /* Controls blend softness */
-    z-index: 0;
-}
-
-.services-page .container {
-    position: relative;
-    z-index: 1;
-}
-/* ======================
-  Training PAGE BACKGROUND
-====================== */
-.training-page {
-    position: relative;
-    overflow: hidden;
-}
-
-.training-page::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: 
-        linear-gradient(
-            180deg,
-            rgba(40, 44, 120, 0.85),
-            rgba(25, 30, 90, 0.9)
-        ),
-        url("../assets/training-bg.webp");
-    background-repeat: no-repeat;
-    background-position: center 20%;
-    background-size: 100%;
-    opacity: 0.5;   /* Controls blend softness */
-    z-index: 0;
-}
-
-.training-page .container {
-    position: relative;
-    z-index: 1;
-}
-/* ======================
-   MODAL
-====================== */
-.modal {
-    display: none;
-    position: fixed;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.65);
-    backdrop-filter: blur(6px);
-    justify-content: center;
-    align-items: center;
-    z-index: 999;
-}
-
-.modal-content {
-    background: rgba(40, 44, 120, 0.95);
-    padding: 40px;
-    border-radius: 16px;
-    width: 90%;
-    max-width: 500px;
-    position: relative;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
-}
-
-.modal-content h2 {
-    margin-bottom: 20px;
-    color: #ffffff;
-}
-
-.modal-content input,
-.modal-content textarea {
-    width: 100%;
-    padding: 12px 14px;
-    margin-bottom: 16px;
-    border-radius: 8px;
-    border: none;
-    outline: none;
-    font-size: 14px;
-}
-
-.modal-content textarea {
-    resize: none;
-}
-
-.close-btn {
-    position: absolute;
-    top: 15px;
-    right: 20px;
-    font-size: 22px;
-    cursor: pointer;
-}
-
-
-
-
