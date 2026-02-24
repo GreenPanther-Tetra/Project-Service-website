@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mendix | A3 Services</title>
     <link rel="stylesheet" href="./css/style.css">
 </head>
@@ -11,129 +12,178 @@
 <header class="header">
     <div class="container header-flex">
         <div class="brand">
-            <a href="index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:white;">
-                <img src="./assets/logo.png" alt="A3 Logo">
-                <span>A3 Services</span>
-            </a>
+            <img src="./assets/logo.png" alt="A3 Logo">
+            <span>A3 Services</span>
         </div>
 
         <nav class="nav">
-            <a href="index.html#technologies">Technologies</a>
-            <a href="index.html#offerings">What We Offer</a>
+            <a href="index.html#capabilities">Capabilities</a>
+            <a href="index.html#delivery">Delivery Model</a>
+            <button class="btn-primary btn-header" onclick="window.location.href='index.html'">
+                Home
+            </button>
         </nav>
     </div>
 </header>
 
-<!-- PAGE CONTENT -->
-<section class="section mendix-page">
- <div class="container">
+<main class="page-wrapper">
 
-    <h1>Enterprise Digital Platforms & Rapid Application Development</h1>
+<!-- HERO -->
+<section class="page-hero">
+    <div class="container page-hero-inner">
 
-    <p style="margin-top:20px; line-height:1.8;">
-        At A3 Services, we design and deliver scalable enterprise-grade digital platforms
-        that accelerate innovation and streamline business operations. Our capability
-        lies in building secure, high-performance applications that integrate seamlessly
-        across enterprise ecosystems while maintaining governance and scalability.
-    </p>
-
-    <h3 style="margin-top:40px;">What We Enable</h3>
-
-    <ul style="margin-top:20px; line-height:1.9;">
-        <li>
-            <strong>Enterprise Application Modernization:</strong>
-            Transform legacy systems into agile, cloud-ready platforms that support
-            continuous innovation and rapid business adaptation.
-        </li>
-
-        <li>
-            <strong>End-to-End System Integration:</strong>
-            Connect ERP, SAP, CRM, APIs, and third-party services into a unified
-            digital ecosystem ensuring real-time data visibility.
-        </li>
-
-        <li>
-            <strong>Workflow & Process Digitization:</strong>
-            Replace manual processes with intelligent, structured digital workflows
-            improving speed, accuracy, and compliance.
-        </li>
-
-        <li>
-            <strong>Scalable Architecture Design:</strong>
-            Implement domain-driven, modular architectures that scale across departments,
-            geographies, and enterprise use cases.
-        </li>
-
-        <li>
-            <strong>Cloud-Native Deployment & DevOps:</strong>
-            Enable secure multi-environment deployments with CI/CD pipelines,
-            lifecycle management, and performance optimization.
-        </li>
-
-        <li>
-            <strong>Governance & Performance Optimization:</strong>
-            Establish structured development standards, reusable components,
-            and monitoring frameworks to ensure long-term sustainability.
-        </li>
-    </ul>
-
-    <h3 style="margin-top:40px;">Business Impact</h3>
-
-    <p style="margin-top:20px; line-height:1.8;">
-        Our enterprise platforms reduce development cycles, improve operational
-        efficiency, enhance cross-system collaboration, and provide the flexibility
-        organizations need to respond rapidly to evolving market demands.
-    </p>
-
-
-</div>
-
-    <!-- SECTION 3 -->
-    <div class="feature-section">
-        <div class="feature-text">
-            <h2>Cloud & DevOps Strategy</h2>
+        <div class="page-hero-text">
+            <h1>Enterprise Digital Platforms</h1>
             <p>
-                Deploy and scale applications confidently with Mendix Cloud, Private Cloud,
-                CI/CD pipelines, and structured environment governance.
+                Scalable, secure, and high-performance enterprise applications 
+                designed to accelerate innovation and streamline operations.
             </p>
+
+            <button class="btn-primary" id="openMendixModal">
+                Discuss Your Platform Vision
+            </button>
         </div>
 
-        <div class="feature-image">
-            <img src="assets/images/mendix-cloud.jpg" alt="Cloud Deployment">
+        <div class="page-hero-image">
+            <img src="./assets/images/mendix-hero.jpg" alt="Enterprise Platform">
         </div>
+
     </div>
-
-    <!-- SECTION 4 -->
-    <div class="feature-section reverse">
-        <div class="feature-text">
-            <h2>Performance & Governance</h2>
-            <p>
-                We implement performance optimization frameworks, governance models,
-                and monitoring strategies to ensure long-term reliability and scalability.
-            </p>
-        </div>
-
-        <div class="feature-image">
-            <img src="assets/images/mendix-governance.jpg" alt="Governance Framework">
-        </div>
-    </div>
-
-    <div style="text-align:center; margin-top:60px;">
-        <button class="btn-primary" onclick="window.location.href='index.html'">
-            ← Back to Home
-        </button>
-    </div>
-
-</div>
 </section>
 
+<!-- FEATURE 1 -->
+<section class="container feature-block">
+    <div class="feature-grid">
 
-<!-- FOOTER -->
-<footer class="footer">
-    <div class="container">
-        <p>© 2026 A3 Services. Strategy & Innovation.</p>
+        <div class="feature-text">
+            <h2>Modern Application Architecture</h2>
+            <p>
+                We design domain-driven, modular enterprise platforms that integrate 
+                ERP systems, APIs, CRM platforms, and internal workflows into a unified ecosystem. 
+                Built for scalability, performance, and long-term sustainability.
+            </p>
+        </div>
+
+        <div class="feature-image">
+            <img src="./assets/images/mendix-development.jpg" alt="Application Architecture">
+        </div>
+
     </div>
-</footer>
+</section>
+
+<!-- FEATURE 2 -->
+<section class="container feature-block reverse">
+    <div class="feature-grid">
+
+        <div class="feature-text">
+            <h2>Seamless System Integration</h2>
+            <p>
+                Real-time API orchestration and SAP integrations enabling cross-system 
+                synchronization, process visibility, and intelligent decision-making 
+                across enterprise departments.
+            </p>
+        </div>
+
+        <div class="feature-image">
+            <img src="./assets/images/mendix-integration.jpg" alt="System Integration">
+        </div>
+
+    </div>
+</section>
+
+<!-- FEATURE 3 -->
+<section class="container feature-block">
+    <div class="feature-grid">
+
+        <div class="feature-text">
+            <h2>Cloud-Native Deployment</h2>
+            <p>
+                Secure cloud deployments with CI/CD pipelines, multi-environment 
+                configuration, automated testing, and performance monitoring. 
+                Ensuring agility, resilience, and enterprise-grade reliability.
+            </p>
+        </div>
+
+        <div class="feature-image">
+            <img src="./assets/images/mendix-cloud.jpg" alt="Cloud Deployment">
+        </div>
+
+    </div>
+</section>
+
+<!-- FEATURE 4 -->
+<section class="container feature-block reverse">
+    <div class="feature-grid">
+
+        <div class="feature-text">
+            <h2>Governance & Maintenance</h2>
+            <p>
+                Structured governance frameworks, reusable components, lifecycle 
+                management, and proactive monitoring to ensure continuous 
+                optimization, compliance, and long-term platform stability.
+            </p>
+        </div>
+
+        <div class="feature-image">
+            <img src="./assets/images/mendix-governance.jpg" alt="Governance and Maintenance">
+        </div>
+
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container">
+        <h2>Ready to Modernize Your Enterprise Platform?</h2>
+        <button class="btn-primary" id="openMendixModalBottom">
+            Reach Out to Us
+        </button>
+    </div>
+</section>
+
+</main>
+
+<!-- REACH OUT MODAL -->
+<div class="modal" id="reachModal">
+    <div class="modal-content">
+
+        <span class="close-btn" id="closeModal">&times;</span>
+
+        <h2>Reach Out to Us</h2>
+
+        <form name="contact" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="contact">
+
+            <input type="text" name="fullname" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email ID" required>
+            <input type="tel" name="mobile" placeholder="Mobile Number" required>
+            <textarea name="description" placeholder="Describe your requirement..." rows="5" required></textarea>
+
+            <button type="submit" class="btn-primary">
+                Send Request
+            </button>
+        </form>
+
+    </div>
+</div>
+
+<!-- SCRIPT -->
+<script>
+    const modal = document.getElementById("reachModal");
+    const openBtn = document.getElementById("openMendixModal");
+    const openBtnBottom = document.getElementById("openMendixModalBottom");
+    const closeBtn = document.getElementById("closeModal");
+
+    openBtn.onclick = () => modal.style.display = "flex";
+    openBtnBottom.onclick = () => modal.style.display = "flex";
+    closeBtn.onclick = () => modal.style.display = "none";
+
+    window.onclick = (e) => {
+        if (e.target === modal) {
+            modal.style.display = "none";
+        }
+    };
+</script>
 
 </body>
 </html>

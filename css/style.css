@@ -414,3 +414,162 @@ body {
     font-size: 16px;
     color: #555;
 }
+/* ======================
+   PAGE HERO
+====================== */
+
+.page-hero {
+    padding: 140px 0;
+    background: linear-gradient(180deg, #f8f5fd, #ffffff);
+}
+
+.page-hero-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.page-hero-text {
+    flex: 1;
+}
+
+.page-hero-text h1 {
+    font-size: 48px;
+    color: #6f2dbd;
+    margin-bottom: 20px;
+}
+
+.page-hero-text p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.page-hero-image {
+    flex: 1;
+}
+
+.page-hero-image img {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.08);
+}
+
+/* Mobile */
+@media (max-width: 900px) {
+    .page-hero-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+/* ======================
+   PAGE WRAPPER
+====================== */
+.page-wrapper {
+    padding-top: 80px;
+}
+
+/* ======================
+   PAGE HERO
+====================== */
+.page-hero {
+    padding: 120px 0;
+    background: linear-gradient(180deg, #f8f5fd, #ffffff);
+}
+
+.page-hero-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.page-hero-text {
+    flex: 1;
+}
+
+.page-hero-text h1 {
+    font-size: 48px;
+    color: #6f2dbd;
+    margin-bottom: 20px;
+}
+
+.page-hero-text p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.page-hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.page-hero-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.08);
+}
+
+/* ======================
+   FEATURE BLOCKS
+====================== */
+.feature-block {
+    padding: 100px 0;
+}
+
+.feature-grid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.feature-block.reverse .feature-grid {
+    flex-direction: row-reverse;
+}
+
+.feature-text {
+    flex: 1;
+}
+
+.feature-text h2 {
+    color: #6f2dbd;
+    margin-bottom: 20px;
+}
+
+.feature-text p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.feature-image {
+    flex: 1;
+    text-align: center;
+}
+
+.feature-image img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 18px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* ======================
+   RESPONSIVE FIX
+====================== */
+@media (max-width: 900px) {
+
+    .page-hero-inner,
+    .feature-grid {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .page-hero-text h1 {
+        font-size: 34px;
+    }
+}
