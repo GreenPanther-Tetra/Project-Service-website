@@ -2,7 +2,8 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Mendix | A3 Services</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UiPath | A3 Services</title>
     <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
@@ -11,25 +12,28 @@
 <header class="header">
     <div class="container header-flex">
         <div class="brand">
-            <a href="index.html" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:white;">
-                <img src="./assets/logo.png" alt="A3 Logo">
-                <span>A3 Services</span>
-            </a>
+            <img src="./assets/logo.png" alt="A3 Logo">
+            <span>A3 Services</span>
         </div>
 
         <nav class="nav">
-            <a href="index.html#technologies">Technologies</a>
-            <a href="index.html#offerings">What We Offer</a>
+            <a href="index.html#capabilities">Capabilities</a>
+            <a href="index.html#delivery">Delivery Model</a>
+            <button class="btn-primary btn-header" onclick="window.location.href='index.html'">
+                Home
+            </button>
         </nav>
     </div>
 </header>
 
-<!-- PAGE CONTENT -->
-<section class="section uipath-page">
-<div class="container">
+<main class="page-wrapper">
 
-    <h1>UiPath Automation Solutions</h1>
+<!-- HERO -->
+<section class="page-hero">
+    <div class="container page-hero-inner">
 
+        <div class="page-hero-text">
+            <h1>UiPath Automation Solutions</h1>
     <p style="margin-top:20px; line-height:1.8;">
         At <strong>A3 Services</strong>, we deliver enterprise-grade robotic process automation 
         solutions using the UiPath platform. We help organizations streamline operations, 
@@ -42,53 +46,163 @@
         We design automation ecosystems that scale securely and align with your digital strategy.
     </p>
 
-    <h3 style="margin-top:40px;">Automation Strategy & Assessment</h3>
-    <ul style="margin-top:15px; line-height:1.8;">
-        <li>Automation opportunity identification</li>
-        <li>Process feasibility analysis</li>
-        <li>ROI evaluation and prioritization</li>
-        <li>Automation roadmap creation</li>
-    </ul>
 
-    <h3 style="margin-top:35px;">Bot Development & Deployment</h3>
-    <ul style="margin-top:15px; line-height:1.8;">
-        <li>Attended and unattended bot development</li>
-        <li>Reusable component framework design</li>
-        <li>Error handling and exception management</li>
-        <li>Secure credential management</li>
-    </ul>
+            <button class="btn-primary" id="openMendixModal">
+                Discuss Your Platform Vision
+            </button>
+        </div>
 
-    <h3 style="margin-top:35px;">Enterprise Orchestration</h3>
-    <ul style="margin-top:15px; line-height:1.8;">
-        <li>UiPath Orchestrator configuration</li>
-        <li>Bot scheduling & monitoring</li>
-        <li>Queue management</li>
-        <li>Audit logs & governance controls</li>
-    </ul>
+        <div class="page-hero-image">
+            <img src="./assets/images/uipath-hero.jpeg" alt="UiPath Automation">
+        </div>
 
-    <h3 style="margin-top:35px;">Intelligent Automation</h3>
-    <ul style="margin-top:15px; line-height:1.8;">
-        <li>Document understanding & OCR integration</li>
-        <li>AI-powered decision automation</li>
-        <li>Integration with APIs & enterprise systems</li>
-        <li>Analytics & performance dashboards</li>
-    </ul>
-
-    <button class="btn-primary" onclick="window.location.href='index.html'" style="margin-top:50px;">
-        ← Back to Home
-    </button>
-
-</div>
-
+    </div>
 </section>
 
+<!-- FEATURE 1 -->
+<section class="container feature-block">
+    <div class="feature-grid">
 
+        <div class="feature-text">
+            <h2>Automation Strategy & Assessment</h2>
+            <p>
+            We identify high-value automation opportunities by analyzing business processes, operational 
+            pain points, and repetitive tasks. Our feasibility assessments evaluate technical viability,
+            complexity, and system dependencies to ensure successful implementation.
+            We prioritize initiatives based on ROI and create a clear, phased automation roadmap aligned 
+            with business goals.
+            </p>
+        </div>
+
+        <div class="feature-image">
+            <img src="./assets/images/uipath-strategy.jpeg" alt="Automation Strategy">
+        </div>
+
+    </div>
+</section>
+
+<!-- FEATURE 2 -->
+<section class="container feature-block reverse">
+    <div class="feature-grid">
+
+        <div class="feature-text">
+            <h2>Bot Development & Deployment</h2>
+            <p>
+            We develop attended and unattended bots tailored to operational requirements, 
+            ensuring scalability and performance. A reusable component framework is designed to 
+            accelerate development, maintain consistency, and reduce long-term maintenance effort. 
+            Robust error handling, exception management, and secure credential controls are implemented 
+            to ensure stability and security.
+        </div>
+
+        <div class="feature-image">
+            <img src="./assets/images/uipath-development.jpeg" alt="Bot Development & Deployment">
+        </div>
+
+    </div>
+</section>
+
+<!-- FEATURE 3 -->
+<section class="container feature-block">
+    <div class="feature-grid">
+
+        <div class="feature-text">
+            <h2>Enterprise Orchestration</h2>
+            <p>
+            We configure enterprise orchestration platforms to centrally manage, control, and scale 
+            automation initiatives. Bots are scheduled, monitored, and optimized through structured queue
+            management and performance tracking. Audit logs and governance controls ensure transparency,
+            compliance, and enterprise-grade oversight.
+            </p>
+        </div>
+
+        <div class="feature-image">
+            <img src="./assets/images/uipath-orchestration.jpeg" alt="Enterprise Orchestration">
+        </div>
+
+    </div>
+</section>
+
+<!-- FEATURE 4 -->
+<section class="container feature-block reverse">
+    <div class="feature-grid">
+
+        <div class="feature-text">
+            <h2>Intelligent Automation</h2>
+            <p>
+            We enable document understanding and OCR capabilities to extract and process structured and 
+            unstructured data efficiently. AI-powered decision automation enhances accuracy and reduces 
+            manual intervention in complex workflows. Seamless API and enterprise system integrations, 
+            supported by analytics dashboards, provide measurable performance insights and business visibility.
+            </p>
+        </div>
+
+        <div class="feature-image">
+            <img src="./assets/images/uipath-intelligent.jpeg" alt="Intelligent Automation">
+        </div>
+
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container">
+        <h2>Ready to automate your business processes?</h2>
+        <button class="btn-primary" id="openMendixModalBottom">
+            Reach Out to Us
+        </button>
+    </div>
+</section>
+
+</main>
+
+<!-- REACH OUT MODAL -->
+<div class="modal" id="reachModal">
+    <div class="modal-content">
+
+        <span class="close-btn" id="closeModal">&times;</span>
+
+        <h2>Reach Out to Us</h2>
+
+        <form name="contact" method="POST" data-netlify="true">
+            <input type="hidden" name="form-name" value="contact">
+
+            <input type="text" name="fullname" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email ID" required>
+            <input type="tel" name="mobile" placeholder="Mobile Number" required>
+            <textarea name="description" placeholder="Describe your requirement..." rows="5" required></textarea>
+
+            <button type="submit" class="btn-primary">
+                Send Request
+            </button>
+        </form>
+
+    </div>
+</div>
 <!-- FOOTER -->
 <footer class="footer">
     <div class="container">
         <p>© 2026 A3 Services. Strategy & Innovation.</p>
     </div>
 </footer>
+<!-- SCRIPT -->
+<script>
+    const modal = document.getElementById("reachModal");
+    const openBtn = document.getElementById("openMendixModal");
+    const openBtnBottom = document.getElementById("openMendixModalBottom");
+    const closeBtn = document.getElementById("closeModal");
+
+    openBtn.onclick = () => modal.style.display = "flex";
+    openBtnBottom.onclick = () => modal.style.display = "flex";
+    closeBtn.onclick = () => modal.style.display = "none";
+
+    window.onclick = (e) => {
+        if (e.target === modal) {
+            modal.style.display = "none";
+        }
+    };
+</script>
 
 </body>
 </html>
+
